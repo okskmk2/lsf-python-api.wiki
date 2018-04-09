@@ -1,0 +1,14 @@
+class lsf:
+
+# ls Library
+int ls.chdir(string host, string clntdir)
+
+# lsb Library
+
+```python
+def lsb_openjobinfo(jobId :LS_LONG_INT, jobName: string, userName :string, queueName :string, hostName :string, options :int):
+    return job_count :int
+```
+int function(LS_LONG_INT jobId
+
+# glb Library
